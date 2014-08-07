@@ -12,10 +12,10 @@
 
 ## 演題（予定）
 * あいさつ・演者紹介(京都大学　小林慎治） 15分
-* GNU Health (GNU Solidario, Luis Falcon) 45分
-* ORCA関係 45分
-* 休憩（15分）
-* OpenDolphin関係
+* GNU Health (GNU Solidario, Luis Falcon) 50分(講演45分、質疑応答5分）
+* ORCA関係 50分（講演45分、質疑応答5分）
+* 休憩（5分）
+* OpenDolphin関係（
 * 産総研SCC Kit（頼めるかな？）
 
 ## 場所：京都リサーチパーク9号館5階506号室（予定）
