@@ -6,13 +6,15 @@
 
 　
 ## 日時
-* 2014年10月予定
+* 2014年10月11日
 * 13:00-18:00まで
 * 18:30懇親会
 
 ## 演題（予定）
-* GNU Health (GNU Solidario, Luis Falcon)
-* ORCA関係
+* あいさつ・演者紹介(京都大学　小林慎治） 15分
+* GNU Health (GNU Solidario, Luis Falcon) 45分
+* ORCA関係 45分
+* 休憩（15分）
 * OpenDolphin関係
 * 産総研SCC Kit（頼めるかな？）
 
