@@ -20,4 +20,4 @@
 * GISソフトウエアを使用した大規模災害救援ソフトウエアの制作と災害救援プランの策定、（大阪医療センター医療情報部・産婦人科、岡垣篤彦）
 
 ## 申し込み
-\<a class="doorkeeper-registration-widget" href="http://moss.doorkeeper.jp/events/14161">MOSS9(第9回医療オープンソースソフトウェア協議会セミナー)\</a>\<script src="http://widgets.doorkeeper.jp/w/widget.js">\</script>
+http://moss.doorkeeper.jp/events/14161
